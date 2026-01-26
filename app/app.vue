@@ -2,9 +2,9 @@
   <div class="stack">
     <div>navigation</div>
 
-    <AllVillas />
+    <AllVillas class="mb-120" />
 
-    <div>Picture</div>
+    <Landscape />
 
     <div>Curated by locals.</div>
 
@@ -16,4 +16,5 @@
 
 <script setup lang="ts">
 import AllVillas from "./components/AllVillas.vue";
+import Landscape from "./components/Landscape.vue";
 </script>
