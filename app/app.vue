@@ -1,10 +1,8 @@
 <template>
   <div class="stack">
-    <div>teaser</div>
+    <div>navigation</div>
 
     <AllVillas />
-
-    <div>All villas</div>
 
     <div>Picture</div>
 
