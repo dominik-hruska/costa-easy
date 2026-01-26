@@ -8,11 +8,16 @@
     <div class="cards">
       <Card v-for="villa in villas" :key="villa.title" v-bind="villa" />
     </div>
+
+    <div class="cta">
+      <AtomButton link="/all">All villas</AtomButton>
+    </div>
   </div>
 </template>
 
 <script lang="ts" setup>
 import Card from "./Card.vue";
+import AtomButton from "./atoms/AtomButton.vue";
 import type { CardProps } from "~/types/components";
 import JungleHideawayImg from "~/assets/img/jungle-hideaway.png";
 import OceanBreezeImg from "~/assets/img/ocean-breeze-villa.png";
@@ -56,16 +61,22 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: space(16);
-  margin-top: space(32);
+  margin-bottom: space(32);
 
   @include media-up(lg) {
     flex-direction: row;
     gap: space(24);
+    margin-bottom: space(64);
   }
 
   &:deep(.card) {
     flex: 1 1 0;
     min-width: 0;
   }
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
 }
 </style>
