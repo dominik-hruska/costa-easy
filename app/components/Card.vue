@@ -11,7 +11,7 @@
 
     <div class="content">
       <div class="meta">
-        <h5 class="mb-4">{{ title }}</h5>
+        <h5 class="mb-4 title">{{ title }}</h5>
         <p>{{ location }}</p>
       </div>
       <div class="price">
@@ -121,12 +121,29 @@ const { image, title, location, price, priceUnit, sleeps, popular, href } =
       margin-bottom 0.25s ease;
     text-shadow: 0 pxToRem(2) pxToRem(10) rgba(4, 10, 21, 0.35);
 
+    .meta {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .title {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
     .price {
+      flex: 0 0 auto;
       text-align: end;
 
       .night {
         font-size: space(16);
         font-weight: $font-weight-regular;
+      }
+
+      h5 {
+        white-space: nowrap;
       }
     }
   }

@@ -1,12 +1,12 @@
 <template>
   <div class="stack">
-    <div>navigation</div>
+    <Navigation />
 
     <AllVillas class="mb-120" />
 
     <Landscape />
 
-    <div>Curated by locals.</div>
+    <AllActivities />
 
     <div>Reviews</div>
   </div>
@@ -20,5 +20,7 @@
 import AllVillas from "./components/AllVillas.vue";
 import Landscape from "./components/Landscape.vue";
 import Footer from "./components/Footer.vue";
+import Navigation from "./components/Navigation.vue";
 import WhatsAppContact from "./components/WhatsAppContact.vue";
+import AllActivities from "./components/AllActivities.vue";
 </script>

@@ -11,4 +11,5 @@ export type AtomButtonProps = {
   link?: RouteLocationRaw | string;
   newWindow?: boolean;
   type?: "button" | "submit" | "reset";
+  secondary?: boolean;
 };

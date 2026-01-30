@@ -67,7 +67,7 @@
         </div>
 
         <div class="copyright-wrapper">
-          <p>© 2023 — Copyright</p>
+          <p>© {{ currentYear }} — Copyright</p>
           <p>website by DomJul</p>
         </div>
       </div>
@@ -79,9 +79,10 @@
 import AtomButton from "./atoms/AtomButton.vue";
 import AtomLink from "./atoms/AtomLink.vue";
 import AtomTextInput from "./atoms/AtomTextInput.vue";
-
 import InstagramImg from "~/assets/img/instagram.svg";
 import YoutubeImg from "~/assets/img/youtube.svg";
+
+const currentYear = new Date().getFullYear();
 </script>
 
 <style lang="scss" scoped>
@@ -104,15 +105,20 @@ import YoutubeImg from "~/assets/img/youtube.svg";
     position: absolute;
     inset: 0 0 auto 0;
     height: 70%;
-    background-image: linear-gradient(
+    background-image:
+      linear-gradient(
         180deg,
         rgba(11, 15, 23, 0) 0%,
         rgba(11, 15, 23, 0.2) 45%,
         rgba(11, 15, 23, 0.9) 100%
       ),
       url("~/assets/img/footer-bg-img.jpg");
-    background-size: 100% 100%, 100% auto;
-    background-position: top, top center;
+    background-size:
+      100% 100%,
+      100% auto;
+    background-position:
+      top,
+      top center;
     background-repeat: no-repeat, no-repeat;
     z-index: 0;
   }
@@ -128,7 +134,7 @@ import YoutubeImg from "~/assets/img/youtube.svg";
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: color(white);
+    color: color(grey-100);
     margin-bottom: space(120);
 
     .content {

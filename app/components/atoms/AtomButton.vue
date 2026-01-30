@@ -1,8 +1,17 @@
 <template>
-  <AtomLink v-if="link" :to="link" :new-window="newWindow" class="atom-button">
+  <AtomLink
+    v-if="link"
+    :to="link"
+    :new-window="newWindow"
+    class="atom-button"
+    :class="{ 'is-secondary': secondary }">
     <slot />
   </AtomLink>
-  <button v-else class="atom-button" :type="type">
+  <button
+    v-else
+    class="atom-button"
+    :class="{ 'is-secondary': secondary }"
+    :type="type">
     <slot />
   </button>
 </template>
@@ -13,6 +22,7 @@ import type { AtomButtonProps } from "~/types/atoms";
 
 const props = withDefaults(defineProps<AtomButtonProps>(), {
   type: "button",
+  secondary: false,
 });
 </script>
 
@@ -28,9 +38,9 @@ const props = withDefaults(defineProps<AtomButtonProps>(), {
   background: color(blue-500);
   color: color(grey-200);
   box-shadow:
-    0 -2px 2px 0 color(blue-600) inset,
-    0 0 0 2px color(blue-700) inset,
-    0 0 1px 2px rgba(9, 0, 107, 0.2);
+    0 #{pxToRem(-2)} #{pxToRem(2)} 0 color(blue-600) inset,
+    0 0 0 #{pxToRem(2)} color(blue-700) inset,
+    0 0 #{pxToRem(1)} #{pxToRem(2)} rgba(9, 0, 107, 0.2);
   transition: all 0.4s ease-in-out;
   cursor: pointer;
   font-weight: $font-weight-bold;
@@ -43,6 +53,24 @@ const props = withDefaults(defineProps<AtomButtonProps>(), {
 
   &:hover {
     background: color(blue-700);
+  }
+
+  &.is-secondary {
+    background: color(grey-200);
+    border-color: color(grey-300);
+    color: color(grey-900);
+    box-shadow:
+      0 #{pxToRem(-2)} #{pxToRem(2)} 0 #f5f5f5 inset,
+      0 0 0 #{pxToRem(2)} #fafafa inset,
+      0 0 #{pxToRem(1)} #{pxToRem(2)} #d5d7da;
+
+    &:hover {
+      background: color(blue-50);
+      box-shadow:
+        0 #{pxToRem(-2)} #{pxToRem(2)} 0 color(blue-600) inset,
+        0 0 0 #{pxToRem(2)} color(blue-700) inset,
+        0 0 #{pxToRem(1)} #{pxToRem(2)} rgba(9, 0, 107, 0.2);
+    }
   }
 }
 </style>
