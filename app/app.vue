@@ -11,6 +11,8 @@
     <div>Reviews</div>
   </div>
 
+  <WhatsAppContact />
+
   <Footer />
 </template>
 
@@ -18,4 +20,5 @@
 import AllVillas from "./components/AllVillas.vue";
 import Landscape from "./components/Landscape.vue";
 import Footer from "./components/Footer.vue";
+import WhatsAppContact from "./components/WhatsAppContact.vue";
 </script>
