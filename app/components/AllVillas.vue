@@ -30,7 +30,7 @@ const villas: CardProps[] = [
     price: "$250",
     priceUnit: "night",
     sleeps: "8 sleeps",
-    popular: true,
+    badge: "Popular",
     href: "/detail",
   },
   {
@@ -40,7 +40,6 @@ const villas: CardProps[] = [
     price: "$180",
     priceUnit: "night",
     sleeps: "6 sleeps",
-    popular: false,
     href: "/detail",
   },
 ];

@@ -66,6 +66,7 @@ const props = withDefaults(defineProps<AtomButtonProps>(), {
 
     &:hover {
       background: color(blue-50);
+      border-color: color(blue-600);
       box-shadow:
         0 #{pxToRem(-2)} #{pxToRem(2)} 0 color(blue-600) inset,
         0 0 0 #{pxToRem(2)} color(blue-700) inset,

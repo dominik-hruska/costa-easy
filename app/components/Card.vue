@@ -3,8 +3,8 @@
     class="card"
     :to="href"
     :style="{ backgroundImage: `url(${image})` }">
-    <div v-if="popular" class="btn-wrapper">
-      <div class="btn-popular"><img :src="HeartIcon" alt="" /> Popular</div>
+    <div v-if="badge" class="btn-wrapper">
+      <div class="btn-popular"><img :src="HeartIcon" alt="" /> {{ badge }}</div>
     </div>
 
     <div class="mask" aria-hidden="true"></div>
@@ -33,11 +33,11 @@ import type { CardProps } from "~/types/components";
 
 const props = withDefaults(defineProps<CardProps>(), {
   priceUnit: "night",
-  popular: false,
+  badge: "",
   href: "/detail",
 });
 
-const { image, title, location, price, priceUnit, sleeps, popular, href } =
+const { image, title, location, price, priceUnit, sleeps, badge, href } =
   toRefs(props);
 </script>
 

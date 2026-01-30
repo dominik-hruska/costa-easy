@@ -5,6 +5,6 @@ export type CardProps = {
   price: string;
   priceUnit?: string;
   sleeps: string;
-  popular?: boolean;
+  badge?: string;
   href?: string;
 };

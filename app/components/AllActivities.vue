@@ -26,7 +26,7 @@ const activities: CardProps[] = [
     price: "$120",
     priceUnit: "class",
     sleeps: "10 spots",
-    popular: true,
+    badge: "2-3 hours",
     href: "/detail",
   },
   {
@@ -36,7 +36,6 @@ const activities: CardProps[] = [
     price: "$95",
     priceUnit: "session",
     sleeps: "1–2 people",
-    popular: false,
     href: "/detail",
   },
   {
@@ -46,7 +45,7 @@ const activities: CardProps[] = [
     price: "$60",
     priceUnit: "entry",
     sleeps: "Unlimited",
-    popular: true,
+    badge: "1/2 full day",
     href: "/detail",
   },
 ];
