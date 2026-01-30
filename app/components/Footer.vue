@@ -86,9 +86,41 @@ import YoutubeImg from "~/assets/img/youtube.svg";
 
 <style lang="scss" scoped>
 .footer {
-  background-color: color(grey-600);
+  --footer-bg-color: #0b0f17;
+  background-color: var(--footer-bg-color);
+  background-image: linear-gradient(
+    180deg,
+    rgba(11, 15, 23, 0.05) 40%,
+    rgba(11, 15, 23, 0.45) 70%,
+    rgba(11, 15, 23, 1) 100%
+  );
   padding-top: space(120);
   padding-bottom: space(48);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 70%;
+    background-image: linear-gradient(
+        180deg,
+        rgba(11, 15, 23, 0) 0%,
+        rgba(11, 15, 23, 0.2) 45%,
+        rgba(11, 15, 23, 0.9) 100%
+      ),
+      url("~/assets/img/footer-bg-img.jpg");
+    background-size: 100% 100%, 100% auto;
+    background-position: top, top center;
+    background-repeat: no-repeat, no-repeat;
+    z-index: 0;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+  }
 
   .top-level {
     display: flex;
@@ -180,6 +212,7 @@ import YoutubeImg from "~/assets/img/youtube.svg";
         font-size: pxToRem(18);
         color: color(grey-400);
         margin-bottom: space(16);
+        font-weight: $font-weight-medium;
 
         @include media-up(md) {
           font-size: pxToRem(20);
@@ -200,7 +233,7 @@ import YoutubeImg from "~/assets/img/youtube.svg";
     flex-wrap: wrap;
     gap: space(4);
     margin-bottom: space(24);
-    color: color(white);
+    color: color(grey-600);
     text-transform: uppercase;
     font-size: pxToRem(12);
 
@@ -221,7 +254,7 @@ import YoutubeImg from "~/assets/img/youtube.svg";
   .copyright-wrapper {
     display: flex;
     justify-content: space-between;
-    color: color(white);
+    color: color(grey-600);
     font-size: pxToRem(12);
     gap: space(32);
   }
