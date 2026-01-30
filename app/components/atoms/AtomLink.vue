@@ -9,7 +9,7 @@
     <slot />
   </NuxtLink>
   <a
-    v-else-if="isHref"
+    v-else="isHref"
     :href="href"
     :target="newWindow ? '_blank' : undefined"
     :rel="newWindow ? 'noopener' : undefined"

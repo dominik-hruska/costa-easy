@@ -1,0 +1,229 @@
+<template>
+  <div class="footer">
+    <div class="container">
+      <div class="top-level">
+        <div class="content">
+          <h2 class="mb-16">Ready to Start Your Adventure?</h2>
+          <p class="mb-32">
+            Let us help you find the perfect property for your Costa Rica
+            vacation
+          </p>
+        </div>
+
+        <div><AtomButton>Get in touch</AtomButton></div>
+      </div>
+
+      <div class="medium-level-wrapper">
+        <div class="medium-low-level">
+          <p class="title">Costa Easy</p>
+
+          <p class="description mb-16">
+            Your gateway to paradise. Discover the best vacation rentals in
+            Costa Rica.
+          </p>
+
+          <div class="links">
+            <AtomLink to="mailto:info@costaeasy.com"
+              >info@costaeasy.com</AtomLink
+            >
+            <AtomLink to="tel:+50612345678">+506 1234 5678</AtomLink>
+          </div>
+        </div>
+
+        <div class="medium-level">
+          <div>
+            <p class="title">Costa Easy</p>
+
+            <ul>
+              <li><AtomLink>Properties</AtomLink></li>
+              <li><AtomLink>Activities</AtomLink></li>
+              <li><AtomLink>About us</AtomLink></li>
+              <li><AtomLink>Blog</AtomLink></li>
+            </ul>
+          </div>
+
+          <div class="social-wrapper">
+            <p class="title">Follow us</p>
+
+            <div class="socials">
+              <AtomLink><img :src="InstagramImg" alt="" /></AtomLink>
+              <AtomLink><img :src="YoutubeImg" alt="" /></AtomLink>
+            </div>
+          </div>
+        </div>
+
+        <div class="email-wrapper">
+          <p>Get the latest deals and travel tips delivered to your inbox.</p>
+
+          <AtomTextInput />
+        </div>
+      </div>
+
+      <div class="low-level-wrapper">
+        <div class="privacy-wrapper">
+          <AtomLink>Privacy policy</AtomLink> <span>/</span>
+          <AtomLink>cookies policy</AtomLink> <span>/</span>
+          <AtomLink>manage cookies preference</AtomLink>
+        </div>
+
+        <div class="copyright-wrapper">
+          <p>© 2023 — Copyright</p>
+          <p>website by DomJul</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import AtomButton from "./atoms/AtomButton.vue";
+import AtomLink from "./atoms/AtomLink.vue";
+import AtomTextInput from "./atoms/AtomTextInput.vue";
+
+import InstagramImg from "~/assets/img/instagram.svg";
+import YoutubeImg from "~/assets/img/youtube.svg";
+</script>
+
+<style lang="scss" scoped>
+.footer {
+  background-color: color(grey-600);
+  padding-top: space(120);
+  padding-bottom: space(48);
+
+  .top-level {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: color(white);
+    margin-bottom: space(120);
+
+    .content {
+      max-width: pxToRem(624);
+
+      p {
+        @include media-up(md) {
+          font-size: pxToRem(20);
+        }
+      }
+    }
+  }
+
+  .medium-level-wrapper {
+    @include media-up(xl) {
+      display: flex;
+      gap: space(48);
+      margin-inline: space(48);
+      padding-bottom: space(160);
+    }
+
+    .title {
+      color: color(grey-300);
+      font-weight: $font-weight-medium;
+      margin-bottom: space(24);
+      opacity: 0.4;
+    }
+
+    .medium-low-level {
+      margin-bottom: space(16);
+
+      .description {
+        color: color(grey-300);
+        max-width: pxToRem(260);
+      }
+
+      .links {
+        color: color(grey-300);
+        display: grid;
+        text-decoration: underline;
+        gap: pxToRem(6);
+      }
+    }
+
+    .medium-level {
+      display: flex;
+      gap: space(64);
+      margin-bottom: space(48);
+
+      @include media-up(xl) {
+        gap: space(160);
+      }
+
+      ul {
+        padding: 0;
+        color: color(grey-300);
+
+        li {
+          list-style: none;
+          margin-bottom: pxToRem(6);
+        }
+      }
+
+      .social-wrapper {
+        .socials {
+          display: inline-flex;
+          gap: space(24);
+        }
+      }
+    }
+
+    .email-wrapper {
+      margin-bottom: space(32);
+
+      @include media-up(xl) {
+        margin-left: auto;
+        max-width: pxToRem(280);
+      }
+
+      p {
+        font-size: pxToRem(18);
+        color: color(grey-400);
+        margin-bottom: space(16);
+
+        @include media-up(md) {
+          font-size: pxToRem(20);
+        }
+      }
+    }
+  }
+
+  .low-level-wrapper {
+    @include media-up(xl) {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+
+  .privacy-wrapper {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: space(4);
+    margin-bottom: space(24);
+    color: color(white);
+    text-transform: uppercase;
+    font-size: pxToRem(12);
+
+    @include media-up(xl) {
+      margin-bottom: 0;
+    }
+
+    a {
+      text-decoration: underline;
+      text-decoration-skip-ink: auto;
+    }
+
+    span {
+      text-decoration: none;
+    }
+  }
+
+  .copyright-wrapper {
+    display: flex;
+    justify-content: space-between;
+    color: color(white);
+    font-size: pxToRem(12);
+    gap: space(32);
+  }
+}
+</style>
