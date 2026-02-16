@@ -8,3 +8,12 @@ export type CardProps = {
   badge?: string;
   href?: string;
 };
+
+export type TextWithCtaSectionProps = {
+  titleBefore: string;
+  titleHighlight: string;
+  titleAfter: string;
+  description: string;
+  btnTitle?: string;
+  btnLink?: string;
+};

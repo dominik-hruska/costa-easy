@@ -10,7 +10,7 @@
           </p>
         </div>
 
-        <div><AtomButton>Get in touch</AtomButton></div>
+        <div><AtomButton link="/contact">Get in touch</AtomButton></div>
       </div>
 
       <div class="medium-level-wrapper">
@@ -35,10 +35,15 @@
             <p class="title">Costa Easy</p>
 
             <ul>
-              <li><AtomLink>Properties</AtomLink></li>
-              <li><AtomLink>Activities</AtomLink></li>
-              <li><AtomLink>About us</AtomLink></li>
-              <li><AtomLink>Blog</AtomLink></li>
+              <li><AtomLink to="/properties">Properties</AtomLink></li>
+              <li><AtomLink to="/activities">Activities</AtomLink></li>
+              <li><AtomLink to="/about">About</AtomLink></li>
+              <li><AtomLink to="/contact">Contact</AtomLink></li>
+              <li>
+                <AtomLink to="/terms-and-conditions"
+                  >Terms and conditions</AtomLink
+                >
+              </li>
             </ul>
           </div>
 
@@ -46,8 +51,18 @@
             <p class="title">Follow us</p>
 
             <div class="socials">
-              <AtomLink><img :src="InstagramImg" alt="" /></AtomLink>
-              <AtomLink><img :src="YoutubeImg" alt="" /></AtomLink>
+              <AtomLink
+                to="https://www.instagram.com"
+                new-window
+                aria-label="Instagram">
+                <img :src="InstagramImg" alt="" />
+              </AtomLink>
+              <AtomLink
+                to="https://www.youtube.com"
+                new-window
+                aria-label="YouTube">
+                <img :src="YoutubeImg" alt="" />
+              </AtomLink>
             </div>
           </div>
         </div>
@@ -61,9 +76,9 @@
 
       <div class="low-level-wrapper">
         <div class="privacy-wrapper">
-          <AtomLink>Privacy policy</AtomLink> <span>/</span>
-          <AtomLink>cookies policy</AtomLink> <span>/</span>
-          <AtomLink>manage cookies preference</AtomLink>
+          <AtomLink to="/terms-and-conditions">Terms and conditions</AtomLink>
+          <span>/</span> <AtomLink to="/about">About</AtomLink> <span>/</span>
+          <AtomLink to="/contact">Contact</AtomLink>
         </div>
 
         <div class="copyright-wrapper">

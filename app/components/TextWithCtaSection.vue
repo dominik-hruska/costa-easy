@@ -1,23 +1,29 @@
 <template>
   <div class="wrapper">
     <h2>
-      Curated by locals. <span class="highlighted-text">Trusted</span> by
-      travelers.
+      {{ titleBefore }}<span class="highlighted-text">{{ titleHighlight }}</span
+      >{{ titleAfter }}
     </h2>
 
     <div>
-      <p class="mb-24">
-        Make every day an adventure.From yoga in the jungle to surfing at
-        sunrise — discover experiences that stay with you.
-      </p>
+      <p class="mb-24">{{ description }}</p>
 
-      <AtomButton secondary>Get in touch</AtomButton>
+      <AtomButton :link="btnLink" secondary>{{ btnTitle }}</AtomButton>
     </div>
   </div>
 </template>
 
 <script lang="ts" setup>
+import { toRefs } from "vue";
 import AtomButton from "./atoms/AtomButton.vue";
+import type { TextWithCtaSectionProps } from "~/types/components";
+
+const props = withDefaults(defineProps<TextWithCtaSectionProps>(), {
+  btnTitle: "Get in touch",
+  btnLink: "/contact",
+});
+const { titleBefore, titleHighlight, titleAfter, description, btnTitle, btnLink } =
+  toRefs(props);
 </script>
 
 <style lang="scss" scoped>

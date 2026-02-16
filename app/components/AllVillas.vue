@@ -10,7 +10,7 @@
     </div>
 
     <div class="cta">
-      <AtomButton link="/all">All villas</AtomButton>
+      <AtomButton link="/properties">All villas</AtomButton>
     </div>
   </div>
 </template>

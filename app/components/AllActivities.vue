@@ -1,6 +1,11 @@
 <template>
   <div class="container">
-    <TextWithCtaSection class="mb-64" />
+    <TextWithCtaSection
+      class="mb-64"
+      title-before="Curated by locals. "
+      title-highlight="Trusted"
+      title-after=" by travelers."
+      description="Make every day an adventure. From yoga in the jungle to surfing at sunrise — discover experiences that stay with you." />
 
     <div class="cards">
       <Card
