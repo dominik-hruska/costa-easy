@@ -70,7 +70,7 @@
         <div class="email-wrapper">
           <p>Get the latest deals and travel tips delivered to your inbox.</p>
 
-          <AtomTextInput />
+          <InputEmail />
         </div>
       </div>
 
@@ -93,7 +93,7 @@
 <script lang="ts" setup>
 import AtomButton from "./atoms/AtomButton.vue";
 import AtomLink from "./atoms/AtomLink.vue";
-import AtomTextInput from "./atoms/AtomTextInput.vue";
+import InputEmail from "./InputEmail.vue";
 import InstagramImg from "~/assets/img/instagram.svg";
 import YoutubeImg from "~/assets/img/youtube.svg";
 
@@ -232,7 +232,7 @@ const currentYear = new Date().getFullYear();
       p {
         font-size: pxToRem(18);
         color: color(grey-400);
-        margin-bottom: space(16);
+        margin-bottom: space(32);
         font-weight: $font-weight-medium;
 
         @include media-up(md) {
