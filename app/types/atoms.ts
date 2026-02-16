@@ -13,3 +13,17 @@ export type AtomButtonProps = {
   type?: "button" | "submit" | "reset";
   secondary?: boolean;
 };
+
+export type AtomTextInputProps = {
+  modelValue?: string;
+  id?: string;
+  name?: string;
+  label?: string;
+  ariaLabel?: string;
+  placeholder?: string;
+  type?: "text" | "email" | "tel" | "search" | "url" | "password";
+  autocomplete?: string;
+  required?: boolean;
+  textarea?: boolean;
+  rows?: number;
+};
