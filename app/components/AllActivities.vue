@@ -2,6 +2,7 @@
   <div class="container">
     <TextWithCtaSection
       class="mb-64"
+      button
       title-before="Curated by locals. "
       title-highlight="Trusted"
       title-after=" by travelers."

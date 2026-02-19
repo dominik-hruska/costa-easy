@@ -27,3 +27,7 @@ export type AtomTextInputProps = {
   textarea?: boolean;
   rows?: number;
 };
+
+export type AtomIconProps = {
+  svg: string;
+};

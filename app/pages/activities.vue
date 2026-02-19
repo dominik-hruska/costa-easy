@@ -1,6 +1,7 @@
 <template>
   <section class="container pt-160 pb-120 stack">
     <TextWithCtaSection
+      button
       title-before="Activities "
       title-highlight="&"
       title-after=" Experiences."

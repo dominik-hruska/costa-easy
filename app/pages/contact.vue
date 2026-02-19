@@ -164,10 +164,6 @@ const onSubmit = () => {
       margin-top: space(24);
       max-width: pxToRem(420);
     }
-
-    .actions :deep(.atom-button) {
-      width: 100%;
-    }
   }
 
   .contact-info {

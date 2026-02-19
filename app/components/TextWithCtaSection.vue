@@ -1,29 +1,57 @@
 <template>
-  <div class="wrapper">
+  <div class="wrapper" :class="{ 'no-button': !shouldRenderButton }">
     <h2>
-      {{ titleBefore }}<span class="highlighted-text">{{ titleHighlight }}</span
+      {{ titleBefore
+      }}<span v-if="titleHighlight" class="highlighted-text">{{
+        titleHighlight
+      }}</span
       >{{ titleAfter }}
     </h2>
 
     <div>
-      <p class="mb-24">{{ description }}</p>
+      <p v-if="description" :class="descriptionSpacingClass">{{ description }}</p>
 
-      <AtomButton :link="btnLink" secondary>{{ btnTitle }}</AtomButton>
+      <AtomButton
+        v-if="shouldRenderButton"
+        :link="resolvedButtonLink"
+        secondary>
+        {{ resolvedButtonTitle }}
+      </AtomButton>
     </div>
   </div>
 </template>
 
 <script lang="ts" setup>
-import { toRefs } from "vue";
+import { computed, toRefs } from "vue";
 import AtomButton from "./atoms/AtomButton.vue";
 import type { TextWithCtaSectionProps } from "~/types/components";
 
 const props = withDefaults(defineProps<TextWithCtaSectionProps>(), {
-  btnTitle: "Get in touch",
-  btnLink: "/contact",
+  titleBefore: "",
+  titleHighlight: "",
+  titleAfter: "",
+  description: "",
 });
-const { titleBefore, titleHighlight, titleAfter, description, btnTitle, btnLink } =
-  toRefs(props);
+const {
+  titleBefore,
+  titleHighlight,
+  titleAfter,
+  description,
+  btnTitle,
+  btnLink,
+} = toRefs(props);
+
+const hasButtonContent = computed(() =>
+  Boolean(props.btnTitle && props.btnLink),
+);
+const shouldRenderButton = computed(() =>
+  props.button !== undefined ? props.button : hasButtonContent.value,
+);
+const descriptionSpacingClass = computed(() =>
+  shouldRenderButton.value ? "mb-24" : "mb-8",
+);
+const resolvedButtonTitle = computed(() => btnTitle.value ?? "Get in touch");
+const resolvedButtonLink = computed(() => btnLink.value ?? "/contact");
 </script>
 
 <style lang="scss" scoped>
@@ -34,8 +62,18 @@ const { titleBefore, titleHighlight, titleAfter, description, btnTitle, btnLink 
     justify-content: space-between;
   }
 
+  &.no-button {
+    @include media-up(xl) {
+      align-items: end;
+    }
+  }
+
   h2 {
     color: color(grey-900);
+
+    @include media-up(xl) {
+      margin-bottom: 0;
+    }
 
     .highlighted-text {
       color: color(blue-500);

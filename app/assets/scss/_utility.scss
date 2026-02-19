@@ -35,11 +35,11 @@ a {
 }
 
 .stack {
-  & > * {
-    margin-bottom: space(48);
+  & > *:not(:last-child) {
+    margin-bottom: space(64);
 
     @include media-up(xxxxl) {
-      margin-bottom: space(64);
+      margin-bottom: space(96);
     }
   }
 }
