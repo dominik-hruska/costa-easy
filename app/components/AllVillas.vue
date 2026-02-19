@@ -1,9 +1,9 @@
 <template>
   <div class="container">
-    <h1>
+    <h2 class="h1">
       Leave the <span class="fw-600">planning to us</span> — just enjoy
       <span class="fw-600">Costa Rica</span>.
-    </h1>
+    </h2>
 
     <div class="cards">
       <Card v-for="villa in villas" :key="villa.title" v-bind="villa" />
@@ -46,7 +46,7 @@ const villas: CardProps[] = [
 </script>
 
 <style lang="scss" scoped>
-h1 {
+h2 {
   color: color(blue-500);
   font-weight: $font-weight-regular;
   max-width: pxToRem(800);
