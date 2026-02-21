@@ -62,6 +62,20 @@ if (!activity) {
   });
 }
 
+const pageTitle = `${activity.title} in ${activity.location} | Costa Easy`;
+const pageDescription = `Explore ${activity.title} in ${activity.location}. Review activity details and send your booking inquiry with Costa Easy.`;
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogType: "article",
+  twitterCard: "summary_large_image",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+});
+
 const openInquiryModal = () => {
   isInquiryModalOpen.value = true;
 };

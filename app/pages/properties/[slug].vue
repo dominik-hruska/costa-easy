@@ -72,6 +72,20 @@ if (!property) {
   });
 }
 
+const pageTitle = `${property.title} | Vacation Rental in ${property.location} | Costa Easy`;
+const pageDescription = `Discover ${property.title} in ${property.location}. Browse details, amenities, and send an inquiry through Costa Easy.`;
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogType: "article",
+  twitterCard: "summary_large_image",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+});
+
 const openInquiryModal = () => {
   isInquiryModalOpen.value = true;
 };

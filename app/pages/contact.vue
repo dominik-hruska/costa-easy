@@ -77,6 +77,21 @@ import AtomTextInput from "~/components/atoms/AtomTextInput.vue";
 import EnvelopeIcon from "~/assets/icon/envelope.svg";
 import PhoneIcon from "~/assets/icon/phone.svg";
 
+const pageTitle = "Contact Costa Easy | Travel Assistance and Inquiries";
+const pageDescription =
+  "Send your Costa Rica inquiry to Costa Easy. We help with vacation rentals, activities, and trip planning support.";
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogType: "website",
+  twitterCard: "summary_large_image",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+});
+
 const form = reactive({
   fullName: "",
   email: "",

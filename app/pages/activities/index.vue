@@ -22,6 +22,21 @@
 import Card from "~/components/Card.vue";
 import TextWithCtaSection from "~/components/TextWithCtaSection.vue";
 import { listingActivityCards } from "~/data/activities";
+
+const pageTitle = "Costa Rica Activities and Experiences | Costa Easy";
+const pageDescription =
+  "Browse curated activities and experiences in Costa Rica, from wellness and nature to adventure trips across top destinations.";
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogType: "website",
+  twitterCard: "summary_large_image",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+});
 </script>
 
 <style lang="scss" scoped>

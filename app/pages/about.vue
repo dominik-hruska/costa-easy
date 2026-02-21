@@ -33,6 +33,21 @@ import JungleHideawayImg from "~/assets/img/jungle-hideaway.png";
 import LandscapeImg from "~/assets/img/landscape.png";
 import OceanBreezeImg from "~/assets/img/ocean-breeze-villa.png";
 
+const pageTitle = "About Costa Easy | Your Local Costa Rica Travel Partner";
+const pageDescription =
+  "Learn about Costa Easy and our mission to make Costa Rica travel simple, authentic, and personalized through handpicked stays and experiences.";
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogType: "website",
+  twitterCard: "summary_large_image",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+});
+
 const heroGallery = [
   {
     src: OceanBreezeImg,

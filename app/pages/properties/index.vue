@@ -29,6 +29,21 @@ import Card from "~/components/Card.vue";
 import TextWithCtaSection from "~/components/TextWithCtaSection.vue";
 import { listingPropertyCards } from "~/data/properties";
 
+const pageTitle = "Vacation Rentals in Costa Rica | Costa Easy";
+const pageDescription =
+  "Explore handpicked Costa Rica vacation rentals, from jungle lodges to beachfront villas, with easy booking support from Costa Easy.";
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogType: "website",
+  twitterCard: "summary_large_image",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+});
+
 const DEFAULT_VISIBLE_VILLAS = 4;
 
 const showAll = ref(false);
