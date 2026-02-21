@@ -1,4 +1,8 @@
-import type { PropertyDetailData, PropertyGalleryImage } from "./components";
+import type {
+  ActivityDetailData,
+  PropertyDetailData,
+  PropertyGalleryImage,
+} from "./components";
 
 export type DetailHeroSectionProps = {
   photos: PropertyGalleryImage[];
@@ -11,7 +15,7 @@ export type DetailHeroLightbox = {
 };
 
 export type DetailInfoPropertiesProps = {
-  property: PropertyDetailData;
+  property: PropertyDetailData | ActivityDetailData;
 };
 
 export type DetailContactFormProps = {

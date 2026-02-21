@@ -89,3 +89,35 @@ export type PropertyDetailRawData = Omit<
   cardImageKey: PropertyImageKey;
   gallery: PropertyRawGalleryImage[];
 };
+
+export type ActivityDetailData = {
+  slug: string;
+  title: string;
+  location: string;
+  price: string;
+  priceUnit: string;
+  sleeps: number;
+  bedrooms: number;
+  bathrooms: number;
+  badge?: string;
+  href: string;
+  cardImage: string;
+  cardAlt: string;
+  gallery: PropertyGalleryImage[];
+  aboutPrimary: string;
+  amenitiesTitle: string;
+  amenities: PropertyAmenity[];
+  aboutSecondary: string;
+  locationTitle: string;
+  locationDescription: string;
+  inquiryTitle: string;
+  inquiryDescription: string;
+};
+
+export type ActivityDetailRawData = Omit<
+  ActivityDetailData,
+  "cardImage" | "gallery"
+> & {
+  cardImageKey: PropertyImageKey;
+  gallery: PropertyRawGalleryImage[];
+};

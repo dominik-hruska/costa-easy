@@ -26,7 +26,8 @@
       :required="required"
       :aria-label="fieldAriaLabel"
       :value="modelValue"
-      @input="onInput" />
+      @input="onInput"
+      @focus="onDateFocus" />
   </div>
 </template>
 
@@ -75,6 +76,28 @@ const onInput = (event: Event) => {
   const target = event.target as HTMLInputElement | HTMLTextAreaElement;
   emit("update:modelValue", target.value);
 };
+
+const openNativeDatePicker = (input: HTMLInputElement) => {
+  if (props.type !== "date") {
+    return;
+  }
+
+  const dateInput = input as HTMLInputElement & { showPicker?: () => void };
+
+  if (typeof dateInput.showPicker !== "function") {
+    return;
+  }
+
+  try {
+    dateInput.showPicker();
+  } catch {
+    // Ignore unsupported or restricted contexts and keep native behavior.
+  }
+};
+
+const onDateFocus = (event: FocusEvent) => {
+  openNativeDatePicker(event.currentTarget as HTMLInputElement);
+};
 </script>
 
 <style lang="scss" scoped>
@@ -82,6 +105,7 @@ const onInput = (event: Event) => {
   display: grid;
   gap: space(8);
   width: 100%;
+  min-width: 0;
 
   .label {
     font-size: pxToRem(14);
@@ -92,6 +116,7 @@ const onInput = (event: Event) => {
   input,
   textarea {
     width: 100%;
+    min-width: 0;
     border: none;
     border-radius: space(4);
     background: color(grey-200);

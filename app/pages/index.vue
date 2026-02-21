@@ -7,8 +7,6 @@
     <Landscape />
 
     <AllActivities />
-
-    <div>Reviews</div>
   </div>
 </template>
 

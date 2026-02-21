@@ -96,12 +96,18 @@ const onSubmit = () => {
 
   .form {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: space(16);
 
     .dates {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
       gap: space(16);
+      min-width: 0;
+
+      > * {
+        min-width: 0;
+      }
 
       @include media-up(md) {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -109,6 +115,8 @@ const onSubmit = () => {
     }
 
     :deep(.atom-text-input) {
+      min-width: 0;
+
       .label {
         font-size: pxToRem(14);
         font-weight: $font-weight-semibold;

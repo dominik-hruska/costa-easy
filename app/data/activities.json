@@ -1,0 +1,271 @@
+[
+  {
+    "slug": "jungle-yoga-nosara",
+    "title": "Jungle Yoga",
+    "location": "Nosara",
+    "price": "$120",
+    "priceUnit": "class",
+    "sleeps": 10,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "badge": "2-3 hours",
+    "href": "/activities/jungle-yoga-nosara",
+    "cardImageKey": "oceanBreezeImg",
+    "cardAlt": "Jungle Yoga",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Jungle Yoga in tropical nature"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Outdoor wellness class in Costa Rica"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Group yoga session surrounded by nature"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Sunset yoga in Costa Rica"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Yoga flow in a peaceful jungle setting"
+      }
+    ],
+    "aboutPrimary": "Start your day with a guided yoga session in the jungle. This experience combines mindful movement, breathwork, and calming natural sounds for a truly restorative morning.",
+    "amenitiesTitle": "What this activity includes",
+    "amenities": [
+      { "label": "Certified instructor" },
+      { "label": "Yoga mats provided" },
+      { "label": "Small group format" },
+      { "label": "Water included" },
+      { "label": "All skill levels" },
+      { "label": "Open-air studio" },
+      { "label": "Local wellness tips" },
+      { "label": "Flexible schedule" },
+      { "label": "Private option" }
+    ],
+    "aboutSecondary": "Ideal for travelers who want a balanced vacation routine. Sessions are designed to improve mobility, reduce stress, and set a relaxed tone for the rest of your day.",
+    "locationTitle": "Meeting Point",
+    "locationDescription": "Located in central Nosara with easy pickup options from nearby accommodations.",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Jungle Yoga? Send us your inquiry and we'll get back to you shortly."
+  },
+  {
+    "slug": "ocean-wellness-massage",
+    "title": "Ocean Wellness Massage",
+    "location": "Santa Teresa",
+    "price": "$95",
+    "priceUnit": "session",
+    "sleeps": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "href": "/activities/ocean-wellness-massage",
+    "cardImageKey": "jungleHideawayImg",
+    "cardAlt": "Ocean Wellness Massage",
+    "gallery": [
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Relaxing wellness massage near the ocean"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Spa treatment in Costa Rica"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Calm massage room atmosphere"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Beachside wellness experience"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Private wellness treatment setup"
+      }
+    ],
+    "aboutPrimary": "Unwind with a personalized massage treatment led by certified therapists. This session focuses on recovery, relaxation, and restoring body balance after active travel days.",
+    "amenitiesTitle": "What this activity includes",
+    "amenities": [
+      { "label": "Professional therapist" },
+      { "label": "Private treatment room" },
+      { "label": "Aromatherapy oils" },
+      { "label": "Flexible duration" },
+      { "label": "Couples option" },
+      { "label": "Relaxing music" },
+      { "label": "Hydration station" },
+      { "label": "Post-session guidance" },
+      { "label": "Easy booking" }
+    ],
+    "aboutSecondary": "Perfect for couples or solo travelers seeking a premium reset. Sessions can be tailored to deep tissue, recovery, or gentle relaxation needs.",
+    "locationTitle": "Meeting Point",
+    "locationDescription": "Santa Teresa wellness studio, with optional in-villa service based on availability.",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Ocean Wellness Massage? Send us your inquiry and we'll get back to you shortly."
+  },
+  {
+    "slug": "volcano-hot-springs-experience",
+    "title": "Volcano Hot Springs Experience",
+    "location": "La Fortuna",
+    "price": "$60",
+    "priceUnit": "entry",
+    "sleeps": 40,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "badge": "1/2 full day",
+    "href": "/activities/volcano-hot-springs-experience",
+    "cardImageKey": "oceanBreezeImg",
+    "cardAlt": "Volcano Hot Springs Experience",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Natural hot springs near volcano"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Thermal pools in tropical surroundings"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Relaxing in warm spring water"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Evening hot springs ambiance"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "La Fortuna wellness day"
+      }
+    ],
+    "aboutPrimary": "Recharge in naturally heated mineral pools at the foot of the volcano. This half-day experience blends relaxation with stunning rainforest and volcanic views.",
+    "amenitiesTitle": "What this activity includes",
+    "amenities": [
+      { "label": "Hot springs access" },
+      { "label": "Changing facilities" },
+      { "label": "Towel rental" },
+      { "label": "Family friendly" },
+      { "label": "Restaurant on site" },
+      { "label": "Lockers available" },
+      { "label": "Shuttle options" },
+      { "label": "Sunset entry slots" },
+      { "label": "Optional spa add-ons" }
+    ],
+    "aboutSecondary": "Great for all ages and a perfect complement to adventure-heavy itineraries. Visit during late afternoon for a cooler atmosphere and memorable evening views.",
+    "locationTitle": "Meeting Point",
+    "locationDescription": "Main entrance near La Fortuna; transport can be arranged on request.",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Volcano Hot Springs Experience? Send us your inquiry and we'll get back to you shortly."
+  },
+  {
+    "slug": "sunset-catamaran-cruise",
+    "title": "Sunset Catamaran Cruise",
+    "location": "Tamarindo",
+    "price": "$140",
+    "priceUnit": "tour",
+    "sleeps": 20,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "badge": "Half day",
+    "href": "/activities/sunset-catamaran-cruise",
+    "cardImageKey": "jungleHideawayImg",
+    "cardAlt": "Sunset Catamaran Cruise",
+    "gallery": [
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Catamaran cruise at sunset"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Ocean views from catamaran deck"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Costa Rica coastal sailing experience"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Sunset over Pacific coastline"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Relaxing afternoon boat trip"
+      }
+    ],
+    "aboutPrimary": "Sail along the Pacific coast with drinks, snacks, and panoramic sunset views. This social experience combines gentle sailing, wildlife spotting, and relaxed onboard atmosphere.",
+    "amenitiesTitle": "What this activity includes",
+    "amenities": [
+      { "label": "Catamaran ride" },
+      { "label": "Snacks and drinks" },
+      { "label": "Sunset route" },
+      { "label": "Music onboard" },
+      { "label": "Swimming stop" },
+      { "label": "Crew assistance" },
+      { "label": "Safety equipment" },
+      { "label": "Group booking" },
+      { "label": "Photo opportunities" }
+    ],
+    "aboutSecondary": "A top pick for couples and groups looking for a scenic evening plan. Arrive early to enjoy the full route and pre-sunset light.",
+    "locationTitle": "Meeting Point",
+    "locationDescription": "Tamarindo marina departure point; check-in opens 30 minutes before departure.",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Sunset Catamaran Cruise? Send us your inquiry and we'll get back to you shortly."
+  },
+  {
+    "slug": "rainforest-zipline-adventure",
+    "title": "Rainforest Zipline Adventure",
+    "location": "Monteverde",
+    "price": "$85",
+    "priceUnit": "person",
+    "sleeps": 16,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "badge": "3-4 hours",
+    "href": "/activities/rainforest-zipline-adventure",
+    "cardImageKey": "oceanBreezeImg",
+    "cardAlt": "Rainforest Zipline Adventure",
+    "gallery": [
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Zipline over rainforest canopy"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Adventure lines in cloud forest"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Panoramic forest adventure"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Guided zipline experience"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Active outdoor tour in Monteverde"
+      }
+    ],
+    "aboutPrimary": "Fly through rainforest canopy lines with professional guides and safety-first operation. This activity is built for travelers who want adrenaline and unforgettable views.",
+    "amenitiesTitle": "What this activity includes",
+    "amenities": [
+      { "label": "Professional guides" },
+      { "label": "Safety briefing" },
+      { "label": "Harness and helmet" },
+      { "label": "Multiple zip lines" },
+      { "label": "Optional rappel" },
+      { "label": "Photo spots" },
+      { "label": "Small group timing" },
+      { "label": "Transport options" },
+      { "label": "Rainforest viewpoints" }
+    ],
+    "aboutSecondary": "Suitable for active travelers and first-timers alike. Comfortable footwear and lightweight clothing are recommended.",
+    "locationTitle": "Meeting Point",
+    "locationDescription": "Monteverde adventure base with scheduled departures throughout the day.",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Rainforest Zipline Adventure? Send us your inquiry and we'll get back to you shortly."
+  }
+]
