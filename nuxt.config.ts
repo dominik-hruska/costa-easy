@@ -4,6 +4,12 @@ import fonts from "./app/config/fonts";
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
+  app: {
+    pageTransition: {
+      name: "page",
+      mode: "out-in",
+    },
+  },
 
   devServer: {
     // Bind to all interfaces so custom hostnames like bs-local.com work during dev.
