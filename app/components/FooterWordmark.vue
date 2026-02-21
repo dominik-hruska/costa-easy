@@ -294,11 +294,12 @@ onUnmounted(() => {
 .footer-wordmark {
   --wordmark-fallback: var(--color-accent, #{color(blue-400)});
   --wordmark-gradient: linear-gradient(
-    182deg,
-    #{rgba(color(blue-100), 0.98)} 2%,
-    #{rgba(color(blue-300), 0.98)} 28%,
-    #{rgba(color(blue-500), 1)} 63%,
-    #{rgba(color(blue-700), 0.96)} 100%
+    186deg,
+    #{rgba(color(white), 0.98)} 0%,
+    #{rgba(color(blue-100), 0.96)} 18%,
+    #{rgba(color(blue-400), 0.98)} 48%,
+    #{rgba(color(blue-600), 0.95)} 78%,
+    #{rgba(color(grey-900), 0.58)} 100%
   );
   width: 100%;
   margin: 0 0 space(24);
