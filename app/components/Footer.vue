@@ -194,6 +194,25 @@ const currentYear = new Date().getFullYear();
         display: grid;
         text-decoration: underline;
         gap: pxToRem(6);
+
+        :deep(a) {
+          display: inline-flex;
+          width: fit-content;
+          text-decoration: underline;
+          text-decoration-thickness: pxToRem(1.2);
+          text-underline-offset: pxToRem(2);
+          transition:
+            color 0.22s ease,
+            text-decoration-color 0.22s ease,
+            transform 0.22s ease;
+
+          &:hover,
+          &:focus-visible {
+            color: color(grey-100);
+            text-decoration-color: rgba(color(grey-100), 0.85);
+            transform: translateX(pxToRem(2));
+          }
+        }
       }
     }
 
@@ -213,6 +232,24 @@ const currentYear = new Date().getFullYear();
         li {
           list-style: none;
           margin-bottom: pxToRem(6);
+
+          :deep(a) {
+            display: inline-flex;
+            width: fit-content;
+            text-decoration-thickness: pxToRem(1.2);
+            text-underline-offset: pxToRem(2);
+            transition:
+              color 0.22s ease,
+              text-decoration-color 0.22s ease,
+              transform 0.22s ease;
+
+            &:hover,
+            &:focus-visible {
+              color: color(grey-100);
+              text-decoration-color: rgba(color(grey-100), 0.75);
+              transform: translateX(pxToRem(2));
+            }
+          }
         }
       }
 
@@ -220,6 +257,36 @@ const currentYear = new Date().getFullYear();
         .socials {
           display: inline-flex;
           gap: space(24);
+
+          :deep(a) {
+            width: pxToRem(40);
+            height: pxToRem(40);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(color(grey-100), 0.04);
+            transition:
+              transform 0.22s ease,
+              background-color 0.22s ease,
+              box-shadow 0.22s ease;
+
+            &:hover,
+            &:focus-visible {
+              transform: translateY(pxToRem(-2)) scale(1.04);
+              background: rgba(color(grey-100), 0.12);
+              box-shadow: 0 pxToRem(8) pxToRem(20) rgba(color(grey-900), 0.35);
+            }
+
+            img {
+              transition: transform 0.22s ease;
+            }
+
+            &:hover img,
+            &:focus-visible img {
+              transform: scale(1.05);
+            }
+          }
         }
       }
     }
@@ -265,9 +332,22 @@ const currentYear = new Date().getFullYear();
       margin-bottom: 0;
     }
 
-    a {
+    :deep(a) {
       text-decoration: underline;
       text-decoration-skip-ink: auto;
+      text-decoration-thickness: pxToRem(1.2);
+      text-underline-offset: pxToRem(2);
+      transition:
+        color 0.22s ease,
+        text-decoration-color 0.22s ease,
+        opacity 0.22s ease;
+
+      &:hover,
+      &:focus-visible {
+        color: color(grey-300);
+        text-decoration-color: rgba(color(grey-300), 0.8);
+        opacity: 1;
+      }
     }
 
     span {
