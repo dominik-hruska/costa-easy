@@ -24,6 +24,11 @@ export default defineNuxtConfig({
       routes: [
         "/",
         "/properties",
+        "/properties/ocean-breeze-villa",
+        "/properties/jungle-hideaway",
+        "/properties/sunset-ridge-residence",
+        "/properties/volcano-view-lodge",
+        "/properties/pacific-retreat-house",
         "/activities",
         "/about",
         "/contact",

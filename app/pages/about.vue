@@ -104,6 +104,7 @@ const rentalsIntro = {
   position: relative;
   overflow: hidden;
   border-radius: space(24);
+  background: color(grey-900);
   min-height: pxToRem(300);
 
   @include media-up(lg) {
@@ -111,7 +112,8 @@ const rentalsIntro = {
   }
 
   img {
-    display: block;
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;

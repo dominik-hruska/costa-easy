@@ -31,3 +31,61 @@ export type AboutStoryPoint = {
   highlight: string;
   after: string;
 };
+
+export type PropertyGalleryImage = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+};
+
+export type PropertyImageKey =
+  | "footerBgImg"
+  | "jungleHideawayImg"
+  | "landscapeImg"
+  | "oceanBreezeImg";
+
+export type PropertyRawGalleryImage = {
+  srcKey: PropertyImageKey;
+  alt: string;
+  width?: number;
+  height?: number;
+};
+
+export type PropertyAmenity = {
+  label: string;
+};
+
+export type PropertyDetailData = {
+  slug: string;
+  title: string;
+  location: string;
+  price: string;
+  priceUnit: string;
+  sleeps: number;
+  bedrooms: number;
+  bathrooms: number;
+  badge?: string;
+  href: string;
+  cardImage: string;
+  cardAlt: string;
+  gallery: PropertyGalleryImage[];
+  aboutPrimary: string;
+  amenitiesTitle: string;
+  amenities: PropertyAmenity[];
+  aboutSecondary: string;
+  locationTitle: string;
+  locationDescription: string;
+  mapEmbedUrl: string;
+  mapLink: string;
+  inquiryTitle: string;
+  inquiryDescription: string;
+};
+
+export type PropertyDetailRawData = Omit<
+  PropertyDetailData,
+  "cardImage" | "gallery"
+> & {
+  cardImageKey: PropertyImageKey;
+  gallery: PropertyRawGalleryImage[];
+};

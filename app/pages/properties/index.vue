@@ -25,69 +25,20 @@
 <script lang="ts" setup>
 import { computed, ref } from "vue";
 import AtomButton from "~/components/atoms/AtomButton.vue";
-import Card from "../components/Card.vue";
-import type { CardProps } from "~/types/components";
+import Card from "~/components/Card.vue";
 import TextWithCtaSection from "~/components/TextWithCtaSection.vue";
-import JungleHideawayImg from "~/assets/img/jungle-hideaway.png";
-import OceanBreezeImg from "~/assets/img/ocean-breeze-villa.png";
+import { listingPropertyCards } from "~/data/properties";
 
 const DEFAULT_VISIBLE_VILLAS = 4;
 
-const villas: CardProps[] = [
-  {
-    image: OceanBreezeImg,
-    title: "Ocean Breeze Villa",
-    location: "Tamarindo & Nosare",
-    price: "$250",
-    priceUnit: "night",
-    sleeps: "8 sleeps",
-    badge: "Popular",
-    href: "/detail",
-  },
-  {
-    image: JungleHideawayImg,
-    title: "Jungle Hideaway",
-    location: "La Fortuna",
-    price: "$180",
-    priceUnit: "night",
-    sleeps: "6 sleeps",
-    href: "/detail",
-  },
-  {
-    image: JungleHideawayImg,
-    title: "Jungle Hideaway",
-    location: "La Fortuna",
-    price: "$180",
-    priceUnit: "night",
-    sleeps: "6 sleeps",
-    href: "/detail",
-  },
-  {
-    image: JungleHideawayImg,
-    title: "Jungle Hideaway",
-    location: "La Fortuna",
-    price: "$180",
-    priceUnit: "night",
-    sleeps: "6 sleeps",
-    href: "/detail",
-  },
-  {
-    image: JungleHideawayImg,
-    title: "Jungle Hideaway",
-    location: "La Fortuna",
-    price: "$180",
-    priceUnit: "night",
-    sleeps: "6 sleeps",
-    href: "/detail",
-  },
-];
-
 const showAll = ref(false);
 const displayedVillas = computed(() =>
-  showAll.value ? villas : villas.slice(0, DEFAULT_VISIBLE_VILLAS),
+  showAll.value
+    ? listingPropertyCards
+    : listingPropertyCards.slice(0, DEFAULT_VISIBLE_VILLAS),
 );
 const canShowMoreButton = computed(
-  () => !showAll.value && villas.length > DEFAULT_VISIBLE_VILLAS,
+  () => !showAll.value && listingPropertyCards.length > DEFAULT_VISIBLE_VILLAS,
 );
 
 const showAllVillas = () => {

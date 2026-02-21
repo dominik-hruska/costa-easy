@@ -6,7 +6,10 @@
     </h2>
 
     <div class="cards">
-      <Card v-for="villa in villas" :key="villa.title" v-bind="villa" />
+      <Card
+        v-for="property in homePropertyCards"
+        :key="property.title"
+        v-bind="property" />
     </div>
 
     <div class="cta">
@@ -18,31 +21,7 @@
 <script lang="ts" setup>
 import Card from "./Card.vue";
 import AtomButton from "./atoms/AtomButton.vue";
-import type { CardProps } from "~/types/components";
-import JungleHideawayImg from "~/assets/img/jungle-hideaway.png";
-import OceanBreezeImg from "~/assets/img/ocean-breeze-villa.png";
-
-const villas: CardProps[] = [
-  {
-    image: OceanBreezeImg,
-    title: "Ocean Breeze Villa",
-    location: "Tamarindo & Nosare",
-    price: "$250",
-    priceUnit: "night",
-    sleeps: "8 sleeps",
-    badge: "Popular",
-    href: "/detail",
-  },
-  {
-    image: JungleHideawayImg,
-    title: "Jungle Hideaway",
-    location: "La Fortuna",
-    price: "$180",
-    priceUnit: "night",
-    sleeps: "6 sleeps",
-    href: "/detail",
-  },
-];
+import { homePropertyCards } from "~/data/properties";
 </script>
 
 <style lang="scss" scoped>

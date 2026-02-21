@@ -34,7 +34,7 @@ import type { CardProps } from "~/types/components";
 const props = withDefaults(defineProps<CardProps>(), {
   priceUnit: "night",
   badge: "",
-  href: "/detail",
+  href: "/properties",
 });
 
 const { image, title, location, price, priceUnit, sleeps, badge, href } =

@@ -32,7 +32,7 @@
 
 <script lang="ts" setup>
 import { computed } from "vue";
-import type { AtomTextInputProps } from "~/types/atoms";
+import type { AtomTextInputEmits, AtomTextInputProps } from "~/types/atoms";
 
 const props = withDefaults(defineProps<AtomTextInputProps>(), {
   modelValue: "",
@@ -42,9 +42,7 @@ const props = withDefaults(defineProps<AtomTextInputProps>(), {
   textarea: false,
 });
 
-const emit = defineEmits<{
-  "update:modelValue": [value: string];
-}>();
+const emit = defineEmits<AtomTextInputEmits>();
 
 const sanitizeIdPart = (value: string) =>
   value

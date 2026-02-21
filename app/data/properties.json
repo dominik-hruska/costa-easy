@@ -1,0 +1,368 @@
+[
+  {
+    "slug": "ocean-breeze-villa",
+    "title": "Ocean Breeze Villa",
+    "location": "Venecia, Kostarika",
+    "price": "$450",
+    "priceUnit": "per night",
+    "sleeps": 8,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "badge": "Popular",
+    "href": "/properties/ocean-breeze-villa",
+    "cardImageKey": "oceanBreezeImg",
+    "cardAlt": "Ocean Breeze Villa",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Ocean Breeze Villa exterior view"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Ocean Breeze Villa jungle atmosphere"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Ocean Breeze Villa terrace view"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Ocean Breeze Villa bedroom"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Ocean Breeze Villa pool side"
+      }
+    ],
+    "aboutPrimary": "Experience pure luxury in this stunning beachfront villa featuring panoramic ocean views, an infinity pool, and direct beach access. Perfect for families or groups seeking the ultimate Costa Rica getaway.",
+    "amenities": [
+      {
+        "label": "Private Pool"
+      },
+      {
+        "label": "Mountain View"
+      },
+      {
+        "label": "Wildlife Viewing"
+      },
+      {
+        "label": "WiFi"
+      },
+      {
+        "label": "Full Kitchen"
+      },
+      {
+        "label": "Eco-Friendly"
+      },
+      {
+        "label": "Covered Terrace"
+      },
+      {
+        "label": "Nature Trails"
+      },
+      {
+        "label": "Parking"
+      }
+    ],
+    "aboutSecondary": "The villa combines modern comfort with tropical design, offering spacious indoor-outdoor living zones and a relaxed atmosphere throughout your stay.",
+    "locationTitle": "Location",
+    "locationDescription": "Set in a quiet area with easy access to beaches, local restaurants, and nature trails. The location balances privacy with convenience for day trips.",
+    "mapEmbedUrl": "https://www.google.com/maps?q=10.4705,-84.6452&z=12&output=embed",
+    "mapLink": "https://maps.google.com/?q=10.4705,-84.6452",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Ocean Breeze Villa? Send us your inquiry and we'll get back to you shortly.",
+    "amenitiesTitle": "Co toto ubytovani nabizi"
+  },
+  {
+    "slug": "jungle-hideaway",
+    "title": "Jungle Hideaway",
+    "location": "La Fortuna",
+    "price": "$180",
+    "priceUnit": "per night",
+    "sleeps": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "href": "/properties/jungle-hideaway",
+    "cardImageKey": "jungleHideawayImg",
+    "cardAlt": "Jungle Hideaway",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Jungle Hideaway exterior view"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Jungle Hideaway jungle atmosphere"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Jungle Hideaway terrace view"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Jungle Hideaway bedroom"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Jungle Hideaway pool side"
+      }
+    ],
+    "aboutPrimary": "A calm rainforest retreat designed for travelers looking to reconnect with nature while enjoying all modern essentials.",
+    "amenities": [
+      {
+        "label": "Private Pool"
+      },
+      {
+        "label": "Mountain View"
+      },
+      {
+        "label": "Wildlife Viewing"
+      },
+      {
+        "label": "WiFi"
+      },
+      {
+        "label": "Full Kitchen"
+      },
+      {
+        "label": "Eco-Friendly"
+      },
+      {
+        "label": "Covered Terrace"
+      },
+      {
+        "label": "Nature Trails"
+      },
+      {
+        "label": "Parking"
+      }
+    ],
+    "aboutSecondary": "Expect warm wooden interiors, a private deck, and frequent wildlife sightings around the property.",
+    "locationTitle": "Location",
+    "locationDescription": "Close to La Fortuna attractions while still tucked away in a peaceful natural environment.",
+    "mapEmbedUrl": "https://www.google.com/maps?q=10.4705,-84.6452&z=12&output=embed",
+    "mapLink": "https://maps.google.com/?q=10.4705,-84.6452",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Jungle Hideaway? Send us your inquiry and we'll get back to you shortly.",
+    "amenitiesTitle": "Co toto ubytovani nabizi"
+  },
+  {
+    "slug": "sunset-ridge-residence",
+    "title": "Sunset Ridge Residence",
+    "location": "Santa Teresa",
+    "price": "$320",
+    "priceUnit": "per night",
+    "sleeps": 7,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "href": "/properties/sunset-ridge-residence",
+    "cardImageKey": "oceanBreezeImg",
+    "cardAlt": "Sunset Ridge Residence",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Sunset Ridge Residence exterior view"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Sunset Ridge Residence jungle atmosphere"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Sunset Ridge Residence terrace view"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Sunset Ridge Residence bedroom"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Sunset Ridge Residence pool side"
+      }
+    ],
+    "aboutPrimary": "A refined hilltop residence with sunset-facing terraces and curated interiors made for longer, relaxed stays.",
+    "amenities": [
+      {
+        "label": "Private Pool"
+      },
+      {
+        "label": "Mountain View"
+      },
+      {
+        "label": "Wildlife Viewing"
+      },
+      {
+        "label": "WiFi"
+      },
+      {
+        "label": "Full Kitchen"
+      },
+      {
+        "label": "Eco-Friendly"
+      },
+      {
+        "label": "Covered Terrace"
+      },
+      {
+        "label": "Nature Trails"
+      },
+      {
+        "label": "Parking"
+      }
+    ],
+    "aboutSecondary": "Large social spaces and seamless indoor-outdoor flow make this home ideal for families and friend groups.",
+    "locationTitle": "Location",
+    "locationDescription": "Minutes from surf spots and wellness studios while preserving calm and privacy in the evenings.",
+    "mapEmbedUrl": "https://www.google.com/maps?q=10.4705,-84.6452&z=12&output=embed",
+    "mapLink": "https://maps.google.com/?q=10.4705,-84.6452",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Sunset Ridge Residence? Send us your inquiry and we'll get back to you shortly.",
+    "amenitiesTitle": "Co toto ubytovani nabizi"
+  },
+  {
+    "slug": "volcano-view-lodge",
+    "title": "Volcano View Lodge",
+    "location": "La Fortuna",
+    "price": "$260",
+    "priceUnit": "per night",
+    "sleeps": 5,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "href": "/properties/volcano-view-lodge",
+    "cardImageKey": "jungleHideawayImg",
+    "cardAlt": "Volcano View Lodge",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Volcano View Lodge exterior view"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Volcano View Lodge jungle atmosphere"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Volcano View Lodge terrace view"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Volcano View Lodge bedroom"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Volcano View Lodge pool side"
+      }
+    ],
+    "aboutPrimary": "A cozy lodge with direct volcano panoramas, hot-tub nights, and carefully selected materials throughout.",
+    "amenities": [
+      {
+        "label": "Private Pool"
+      },
+      {
+        "label": "Mountain View"
+      },
+      {
+        "label": "Wildlife Viewing"
+      },
+      {
+        "label": "WiFi"
+      },
+      {
+        "label": "Full Kitchen"
+      },
+      {
+        "label": "Eco-Friendly"
+      },
+      {
+        "label": "Covered Terrace"
+      },
+      {
+        "label": "Nature Trails"
+      },
+      {
+        "label": "Parking"
+      }
+    ],
+    "aboutSecondary": "Perfect for couples or small families looking for a central base to explore nearby parks and springs.",
+    "locationTitle": "Location",
+    "locationDescription": "Strategically placed for day tours while still offering a quiet atmosphere after sunset.",
+    "mapEmbedUrl": "https://www.google.com/maps?q=10.4705,-84.6452&z=12&output=embed",
+    "mapLink": "https://maps.google.com/?q=10.4705,-84.6452",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Volcano View Lodge? Send us your inquiry and we'll get back to you shortly.",
+    "amenitiesTitle": "Co toto ubytovani nabizi"
+  },
+  {
+    "slug": "pacific-retreat-house",
+    "title": "Pacific Retreat House",
+    "location": "Tamarindo & Nosara",
+    "price": "$290",
+    "priceUnit": "per night",
+    "sleeps": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "href": "/properties/pacific-retreat-house",
+    "cardImageKey": "oceanBreezeImg",
+    "cardAlt": "Pacific Retreat House",
+    "gallery": [
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Pacific Retreat House exterior view"
+      },
+      {
+        "srcKey": "jungleHideawayImg",
+        "alt": "Pacific Retreat House jungle atmosphere"
+      },
+      {
+        "srcKey": "landscapeImg",
+        "alt": "Pacific Retreat House terrace view"
+      },
+      {
+        "srcKey": "footerBgImg",
+        "alt": "Pacific Retreat House bedroom"
+      },
+      {
+        "srcKey": "oceanBreezeImg",
+        "alt": "Pacific Retreat House pool side"
+      }
+    ],
+    "aboutPrimary": "A bright coastal home designed for easy beach days, evening gatherings, and comfortable work-from-paradise routines.",
+    "amenities": [
+      {
+        "label": "Private Pool"
+      },
+      {
+        "label": "Mountain View"
+      },
+      {
+        "label": "Wildlife Viewing"
+      },
+      {
+        "label": "WiFi"
+      },
+      {
+        "label": "Full Kitchen"
+      },
+      {
+        "label": "Eco-Friendly"
+      },
+      {
+        "label": "Covered Terrace"
+      },
+      {
+        "label": "Nature Trails"
+      },
+      {
+        "label": "Parking"
+      }
+    ],
+    "aboutSecondary": "With shaded outdoor seating and practical interior layout, it works equally well for short and long stays.",
+    "locationTitle": "Location",
+    "locationDescription": "Close to key beach towns and local dining, with straightforward access to transport and activities.",
+    "mapEmbedUrl": "https://www.google.com/maps?q=10.4705,-84.6452&z=12&output=embed",
+    "mapLink": "https://maps.google.com/?q=10.4705,-84.6452",
+    "inquiryTitle": "Ready to Book?",
+    "inquiryDescription": "Interested in Pacific Retreat House? Send us your inquiry and we'll get back to you shortly.",
+    "amenitiesTitle": "Co toto ubytovani nabizi"
+  }
+]
