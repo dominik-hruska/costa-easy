@@ -143,6 +143,13 @@ const onDateFocus = (event: FocusEvent) => {
     min-height: pxToRem(44);
   }
 
+  @supports (-webkit-touch-callout: none) {
+    input[type="date"] {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+  }
+
   textarea {
     min-height: pxToRem(110);
     resize: vertical;
