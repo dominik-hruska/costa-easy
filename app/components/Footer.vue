@@ -74,6 +74,8 @@
         </div>
       </div>
 
+      <FooterWordmark />
+
       <div class="low-level-wrapper">
         <div class="privacy-wrapper">
           <AtomLink to="/terms-and-conditions">Terms and conditions</AtomLink>
@@ -93,6 +95,7 @@
 <script lang="ts" setup>
 import AtomButton from "./atoms/AtomButton.vue";
 import AtomLink from "./atoms/AtomLink.vue";
+import FooterWordmark from "./FooterWordmark.vue";
 import InputEmail from "./InputEmail.vue";
 import InstagramImg from "~/assets/img/instagram.svg";
 import YoutubeImg from "~/assets/img/youtube.svg";
