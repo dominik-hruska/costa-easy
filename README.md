@@ -1,75 +1,35 @@
-# Nuxt Minimal Starter
+# Costa Easy
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Website of Costa Easy, villa rentals in Costa Rica: villas with photo galleries and a map, things to do nearby, and an enquiry form.
 
-## Setup
+**Live site:** https://costa-easy.netlify.app
 
-Make sure to install dependencies:
+![Costa Easy homepage](docs/preview.webp)
+
+## Stack
+
+Nuxt 4 (Vue 3, TypeScript), SCSS, PhotoSwipe. Deployed on Netlify.
+
+## What's inside
+
+- Villas and activities live in typed JSON data (`app/data`). Each one gets its own page (`app/pages/properties/[slug].vue`, `app/pages/activities/[slug].vue`), and all pages are prerendered (`nuxt.config.ts`).
+- Villa galleries open in a PhotoSwipe lightbox that loads only when it is needed (`app/components/detail/HeroSection.vue`).
+- Every page sets its own SEO title and description.
+- Page transitions, a video hero and an animated wordmark in the footer.
+
+## Status
+
+Front end only: the enquiry and contact forms are not connected to a back end yet.
+
+## Run locally
 
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
+pnpm dev        # development server on http://localhost:3000
+pnpm generate   # static build in .output/public
+pnpm preview    # serve the build
 ```
 
-## Development Server
+---
 
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+© Dominik Hruška. All rights reserved. The Costa Easy brand, copy and photos belong to their owners.
